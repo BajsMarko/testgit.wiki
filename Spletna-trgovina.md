@@ -1,7 +1,7 @@
-Kratek opis:
+# Kratek opis:
 # Spletna trgovina, ki se specializira na prodaji prenosnih računalnikov.
 
-Zgodovina:
+## Zgodovina:
 ## Smo ekipa, ki je ustvarila ta portal leta 2012 za prodajo vseh izdelkov povezanih z računalniki. Kasneje (2015) smo se odločili, da se bomo specializirali za svetovanje in prodajo samo gotovih prenosnih računalnikov. 
 
 Ekipa: 
@@ -10,4 +10,4 @@ Ekipa:
 * -Oseba 3
 * -Oseba 4
 
-Zahvaljujemo se Vam za obisk naše spletne strani!
+## Zahvaljujemo se Vam za obisk naše spletne strani!
